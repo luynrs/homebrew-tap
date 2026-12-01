@@ -2,25 +2,25 @@
 cask "justray" do
   binary "justray", target: "jray"
 
-  version "1.9.4"
+  version "1.9.5"
 
   on_macos do
     on_arm do
-      sha256 "6f4a04ca88a3d7faf0e4ba2c0dc50e29a16fc93a3e1e6d0c11e62992ab70ce6b"
+      sha256 "da593860eb5fd609c0db7c69ba7ba7be10547d8a3ddd4a74cc50e2b9656706fa"
       url "https://github.com/luynrs/justray/releases/download/v#{version}/justray-#{version}-macos-arm64.tar.gz"
     end
     on_intel do
-      sha256 "62cec82f321e3a0031661fd3993d089c41ef99dbdf4630c19e48fd494dc18cc2"
+      sha256 "061a85cc2a712abb6f91c4ed3d45d3083b984638042a2448cbc918ccef670805"
       url "https://github.com/luynrs/justray/releases/download/v#{version}/justray-#{version}-macos-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b26a421c40e9d057720c94df38f0900445a3d1dea0b08b4152f231145ae29d9d"
+      sha256 "b0375571e1af357680e0bc0784d87448c4d7d55acf1b116e3aafa73e5b5c84b2"
       url "https://github.com/luynrs/justray/releases/download/v#{version}/justray-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "ab382f974334d5ded4295b5394e69c78bb71d23c02710054c094e73688c396a8"
+      sha256 "421026bec4ce4fa663e9485b7147660a498924b5ebdef9502924d6e2376a9c13"
       url "https://github.com/luynrs/justray/releases/download/v#{version}/justray-#{version}-linux-amd64.tar.gz"
     end
   end
